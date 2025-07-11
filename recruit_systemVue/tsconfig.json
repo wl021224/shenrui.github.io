@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "target": "ES2018", // 或其他目标版本
+        "module": "commonjs",
+        "lib": [
+            "ES2018",
+            "DOM"
+        ],
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ]
+        }
+    },
+    "include": [
+        "src"
+    ]
+}
